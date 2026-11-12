@@ -1,0 +1,218 @@
+[
+  {
+    "file": "photos\\noSun.jpg",
+    "image_size": [
+      371,
+      209
+    ],
+    "found": false,
+    "threshold_mode": "percent",
+    "threshold_level": 227.04999999999998,
+    "num_candidates": 1,
+    "reject_reason": "only 0% saturated (need 20%)",
+    "best_rejected": {
+      "pixel": [
+        88.0,
+        174.7
+      ],
+      "saturated_pct": 0.0,
+      "score": 0.1446
+    },
+    "annotated_image": "output\\noSun_sun.jpg"
+  },
+  {
+    "file": "photos\\sun1.jpg",
+    "image_size": [
+      2720,
+      1530
+    ],
+    "found": true,
+    "threshold_mode": "percent",
+    "threshold_level": 242.25,
+    "num_candidates": 1,
+    "pixel": [
+      790.9,
+      1004.18
+    ],
+    "geometric_centroid": [
+      789.95,
+      1003.39
+    ],
+    "blob_area_px": 9582,
+    "score": 0.6089,
+    "lens_model": "rectilinear",
+    "f35_mm": 13.0,
+    "focal_px": 937.7,
+    "off_axis_deg": 33.359,
+    "cam_x_deg": -31.255,
+    "cam_y_deg": -14.31,
+    "elevation_deg": 56.641,
+    "azimuth_deg": null,
+    "runner_up_scores": [],
+    "annotated_image": "output\\sun1_sun.jpg"
+  },
+  {
+    "file": "photos\\sun2.jpg",
+    "image_size": [
+      2720,
+      1530
+    ],
+    "found": true,
+    "threshold_mode": "percent",
+    "threshold_level": 242.25,
+    "num_candidates": 2,
+    "pixel": [
+      1506.58,
+      686.7
+    ],
+    "geometric_centroid": [
+      1506.4,
+      685.92
+    ],
+    "blob_area_px": 7319,
+    "score": 0.5716,
+    "lens_model": "rectilinear",
+    "f35_mm": 13.0,
+    "focal_px": 937.7,
+    "off_axis_deg": 10.05,
+    "cam_x_deg": 8.885,
+    "cam_y_deg": 4.773,
+    "elevation_deg": 79.95,
+    "azimuth_deg": null,
+    "runner_up_scores": [
+      0.0767
+    ],
+    "annotated_image": "output\\sun2_sun.jpg"
+  },
+  {
+    "file": "photos\\sun3.jpg",
+    "image_size": [
+      2720,
+      1530
+    ],
+    "found": true,
+    "threshold_mode": "percent",
+    "threshold_level": 242.25,
+    "num_candidates": 1,
+    "pixel": [
+      1042.2,
+      768.11
+    ],
+    "geometric_centroid": [
+      1041.75,
+      767.59
+    ],
+    "blob_area_px": 5743,
+    "score": 0.6337,
+    "lens_model": "rectilinear",
+    "f35_mm": 13.0,
+    "focal_px": 937.7,
+    "off_axis_deg": 18.723,
+    "cam_x_deg": -18.723,
+    "cam_y_deg": -0.19,
+    "elevation_deg": 71.277,
+    "azimuth_deg": null,
+    "runner_up_scores": [],
+    "annotated_image": "output\\sun3_sun.jpg"
+  },
+  {
+    "file": "photos\\sun4.jpg",
+    "image_size": [
+      2720,
+      1530
+    ],
+    "found": true,
+    "threshold_mode": "percent",
+    "threshold_level": 242.25,
+    "num_candidates": 1,
+    "pixel": [
+      1536.95,
+      734.91
+    ],
+    "geometric_centroid": [
+      1536.31,
+      734.4
+    ],
+    "blob_area_px": 4452,
+    "score": 0.6413,
+    "lens_model": "rectilinear",
+    "f35_mm": 13.0,
+    "focal_px": 937.7,
+    "off_axis_deg": 10.837,
+    "cam_x_deg": 10.687,
+    "cam_y_deg": 1.838,
+    "elevation_deg": 79.163,
+    "azimuth_deg": null,
+    "runner_up_scores": [],
+    "annotated_image": "output\\sun4_sun.jpg"
+  },
+  {
+    "file": "photos\\sun5.jpg",
+    "image_size": [
+      2720,
+      1530
+    ],
+    "found": true,
+    "threshold_mode": "percent",
+    "threshold_level": 242.25,
+    "num_candidates": 4,
+    "pixel": [
+      1600.5,
+      717.2
+    ],
+    "geometric_centroid": [
+      1598.14,
+      716.72
+    ],
+    "blob_area_px": 5323,
+    "score": 0.6156,
+    "lens_model": "rectilinear",
+    "f35_mm": 13.0,
+    "focal_px": 937.7,
+    "off_axis_deg": 14.655,
+    "cam_x_deg": 14.385,
+    "cam_y_deg": 2.919,
+    "elevation_deg": 75.345,
+    "azimuth_deg": null,
+    "runner_up_scores": [
+      0.1005,
+      0.0848,
+      0.082
+    ],
+    "annotated_image": "output\\sun5_sun.jpg"
+  },
+  {
+    "file": "photos\\sun6.jpg",
+    "image_size": [
+      2720,
+      1530
+    ],
+    "found": true,
+    "threshold_mode": "percent",
+    "threshold_level": 242.25,
+    "num_candidates": 3,
+    "pixel": [
+      1391.37,
+      658.75
+    ],
+    "geometric_centroid": [
+      1389.85,
+      657.91
+    ],
+    "blob_area_px": 10896,
+    "score": 0.6712,
+    "lens_model": "rectilinear",
+    "f35_mm": 13.0,
+    "focal_px": 937.7,
+    "off_axis_deg": 6.738,
+    "cam_x_deg": 1.916,
+    "cam_y_deg": 6.465,
+    "elevation_deg": 83.262,
+    "azimuth_deg": null,
+    "runner_up_scores": [
+      0.119,
+      0.1013
+    ],
+    "annotated_image": "output\\sun6_sun.jpg"
+  }
+]
